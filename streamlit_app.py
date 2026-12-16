@@ -16,7 +16,7 @@ GROUPS = {
     },
     "Traditional everyday time": {
         "Vipala": (Fraction(2, 5), False),
-        "Pala": (24, False),
+        "पल": (24, False),
         "Ghadi": (1440, False),
         "Prahara": (10_800, False),
     },
@@ -43,7 +43,7 @@ YEAR_SECONDS = {
 }
 
 EXAMPLES = {
-    "Pala to seconds": ("Pala", "Seconds"),
+    "पल to seconds": ("पल", "Seconds"),
     "Ghadi to minutes": ("Ghadi", "Minutes"),
     "Days to prahara": ("Days", "Prahara"),
     "Kalpa to years": ("Kalpa", "Years"),
