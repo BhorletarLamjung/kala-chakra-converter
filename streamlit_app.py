@@ -1,5 +1,7 @@
 import re
 from fractions import Fraction
+from base64 import b64encode
+from pathlib import Path
 
 import streamlit as st
 
@@ -99,6 +101,26 @@ def load_example(label):
 
 def main():
     st.set_page_config(page_title="काल चक्र | Hindu Time Converter")
+
+    image_path = Path(__file__).with_name("brahma-background.png")
+
+    if image_path.is_file():
+        image_data = b64encode(image_path.read_bytes()).decode("ascii")
+        st.markdown(
+            f"""
+            <style>
+            .stApp {{
+                background:
+                    linear-gradient(90deg, rgba(16, 18, 37, 0.88),
+                                           rgba(16, 18, 37, 0.30)),
+                    url("data:image/png;base64,{image_data}")
+                    right center / cover no-repeat fixed,
+                    #101225;
+            }}
+            </style>
+            """,
+            unsafe_allow_html=True,
+        )
     st.caption("कालचक्र")
     st.title("काल चक्र")
     st.write(
