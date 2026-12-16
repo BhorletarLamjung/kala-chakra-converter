@@ -7,12 +7,12 @@ import streamlit as st
 # Fixed units are measured in seconds. Year-based units use the selected year.
 GROUPS = {
     "Modern time": {
-        "Seconds": (1, False),
-        "Minutes": (60, False),
-        "Hours": (3600, False),
-        "Days": (86_400, False),
-        "Weeks": (604_800, False),
-        "Years": (1, True),
+        "सेकेण्ड": (1, False),
+        "मिनेट": (60, False),
+        "घण्टा": (3600, False),
+        "दिन": (86_400, False),
+        "हप्ता": (604_800, False),
+        "वर्ष": (1, True),
     },
     "Traditional everyday time": {
         "बिपल": (Fraction(2, 5), False),
@@ -43,11 +43,11 @@ YEAR_SECONDS = {
 }
 
 EXAMPLES = {
-    "पल to seconds": ("पल", "Seconds"),
-    "घडी to minutes": ("घडी", "Minutes"),
-    "Days to प्रहर": ("Days", "Prahara"),
-    "कल्प to years": ("कल्प", "Years"),
-    "ब्रह्माको एक जीवन to seconds": ("ब्रह्माको एक जीवन", "Seconds"),
+    "पल to सेकेण्ड": ("पल", "सेकेण्ड"),
+    "घडी to मिनेट": ("घडी", "मिनेट"),
+    "दिन to प्रहर": ("दिन", "प्रहर"),
+    "कल्प to बर्ष": ("कल्प", "बर्ष"),
+    "ब्रह्माको एक जीवन to सेकेण्ड": ("ब्रह्माको एक जीवन", "सेकेण्ड"),
 }
 
 
