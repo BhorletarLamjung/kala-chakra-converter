@@ -98,9 +98,9 @@ def load_example(label):
 
 
 def main():
-    st.set_page_config(page_title="कालचक्र" | Hindu Time Converter")
+    st.set_page_config(page_title="काल चक्र | Hindu Time Converter")
     st.caption("कालचक्र")
-    st.title("कालचक्र")
+    st.title("काल चक्र")
     st.write(
         "Convert Hindu time units and cosmic cycles into modern durations, "
         "in either direction."
