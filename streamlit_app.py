@@ -102,25 +102,24 @@ def load_example(label):
 def main():
     st.set_page_config(page_title="काल चक्र | Hindu Time Converter")
 
-    image_path = Path(__file__).with_name("brahma-background.png")
+    st.markdown(
+        """
+        <style>
+        [data-testid="stAppViewContainer"] {
+            background:
+                linear-gradient(90deg, rgba(16, 18, 37, 0.88),
+                                       rgba(16, 18, 37, 0.25)),
+                url("app/static/brahma-background.png")
+                right center / cover no-repeat;
+        }
+        [data-testid="stHeader"] {
+            background: transparent;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
 
-    if image_path.is_file():
-        image_data = b64encode(image_path.read_bytes()).decode("ascii")
-        st.markdown(
-            f"""
-            <style>
-            .stApp {{
-                background:
-                    linear-gradient(90deg, rgba(16, 18, 37, 0.88),
-                                           rgba(16, 18, 37, 0.30)),
-                    url("data:image/png;base64,{image_data}")
-                    right center / cover no-repeat fixed,
-                    #101225;
-            }}
-            </style>
-            """,
-            unsafe_allow_html=True,
-        )
     st.caption("कालचक्र")
     st.title("काल चक्र")
     st.write(
