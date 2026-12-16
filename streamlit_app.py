@@ -37,9 +37,9 @@ GROUPS = {
 UNITS = {unit: factor for group in GROUPS.values() for unit, factor in group.items()}
 
 YEAR_SECONDS = {
-    "Julian · 365.25 days": 31_557_600,
-    "Gregorian average · 365.2425 days": 31_556_952,
-    "Fixed · 365 days": 31_536_000,
+    "Julian बर्ष · 365.25 days": 31_557_600,
+    "Gregorian बर्ष · 365.2425 days": 31_556_952,
+    "Fixed बर्ष · 365 days": 31_536_000,
 }
 
 EXAMPLES = {
@@ -98,16 +98,16 @@ def load_example(label):
 
 
 def main():
-    st.set_page_config(page_title="Kāla Chakra | Hindu Time Converter")
+    st.set_page_config(page_title="कालचक्र" | Hindu Time Converter")
     st.caption("कालचक्र")
-    st.title("Kāla Chakra")
+    st.title("कालचक्र")
     st.write(
         "Convert Hindu time units and cosmic cycles into modern durations, "
         "in either direction."
     )
 
     st.session_state.setdefault("source", "पल")
-    st.session_state.setdefault("target", "Seconds")
+    st.session_state.setdefault("target", "सेकेण्ड")
     st.session_state.setdefault("amount", "1")
 
     with st.container(border=True):
@@ -154,9 +154,9 @@ def main():
             st.markdown(f"**{heading}**")
             rows = [
                 f"| {name} | {format_duration(Fraction(size), 6)} "
-                f"{'years' if year_based else 'seconds'} |"
+                f"{'बर्ष' if year_based else 'सेकेण्ड'} |"
                 for name, (size, year_based) in units.items()
-                if name != "Years"
+                if name != "बर्ष"
             ]
             st.markdown("\n".join(["| Unit | Duration |", "|---|---|", *rows]))
 
