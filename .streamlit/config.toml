@@ -5,3 +5,5 @@ backgroundColor = "#101225"
 secondaryBackgroundColor = "#282040"
 textColor = "#faf4ff"
 chartCategoricalColors = ["#ffce7c", "#f19ac8", "#a99cff", "#71dacc"]
+[server]
+enableStaticServing = true
