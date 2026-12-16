@@ -15,22 +15,22 @@ GROUPS = {
         "Years": (1, True),
     },
     "Traditional everyday time": {
-        "Vipala": (Fraction(2, 5), False),
+        "बिपल": (Fraction(2, 5), False),
         "पल": (24, False),
-        "Ghadi": (1440, False),
-        "Prahara": (10_800, False),
+        "घडी": (1440, False),
+        "प्रहर": (10_800, False),
     },
     "Yugas and cosmic cycles": {
-        "Satya Yuga": (1_728_000, True),
-        "Treta Yuga": (1_296_000, True),
-        "Dvapara Yuga": (864_000, True),
-        "Kali Yuga": (432_000, True),
-        "Mahāyuga": (4_320_000, True),
-        "Manvantara": (306_720_000, True),
-        "Kalpa": (4_320_000_000, True),
-        "Brahmā’s day + night": (8_640_000_000, True),
-        "Brahmā’s year": (3_110_400_000_000, True),
-        "Brahmā’s lifespan": (311_040_000_000_000, True),
+        "सत्य यूग": (1_728_000, True),
+        "त्रेता यूग": (1_296_000, True),
+        "द्वापर यूग": (864_000, True),
+        "कली यूग": (432_000, True),
+        "महायूग": (4_320_000, True),
+        "मनवन्तर": (306_720_000, True),
+        "कल्प": (4_320_000_000, True),
+        "ब्रह्माको एक दिन": (8_640_000_000, True),
+        "ब्रह्माको एक बर्ष": (3_110_400_000_000, True),
+        "ब्रह्माको एक जीवन": (311_040_000_000_000, True),
     },
 }
 
@@ -44,10 +44,10 @@ YEAR_SECONDS = {
 
 EXAMPLES = {
     "पल to seconds": ("पल", "Seconds"),
-    "Ghadi to minutes": ("Ghadi", "Minutes"),
-    "Days to prahara": ("Days", "Prahara"),
-    "Kalpa to years": ("Kalpa", "Years"),
-    "Brahmā’s lifespan to seconds": ("Brahmā’s lifespan", "Seconds"),
+    "घडी to minutes": ("घडी", "Minutes"),
+    "Days to प्रहर": ("Days", "Prahara"),
+    "कल्प to years": ("कल्प", "Years"),
+    "ब्रह्माको एक जीवन to seconds": ("ब्रह्माको एक जीवन", "Seconds"),
 }
 
 
@@ -106,7 +106,7 @@ def main():
         "in either direction."
     )
 
-    st.session_state.setdefault("source", "Pala")
+    st.session_state.setdefault("source", "पल")
     st.session_state.setdefault("target", "Seconds")
     st.session_state.setdefault("amount", "1")
 
