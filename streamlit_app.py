@@ -132,7 +132,7 @@ def main():
     st.session_state.setdefault("amount", "1")
 
     with st.container(border=True):
-        st.subheader("Time converter")
+        st.subheader("समयको रुपान्तर")
         raw_amount = st.text_input(
             "Amount",
             max_chars=180,
